@@ -7,6 +7,20 @@ adaptativo.
 
 Toda a lógica roda no navegador: sem cadastro, sem login, sem banco de dados, sem servidor e sem chamadas de IA.
 
+## Versão no ar
+
+**https://simulado-nine.vercel.app** · código em https://github.com/rafaelmendoncadev/simulado-matematica
+
+O projeto da Vercel (`simulado`) está ligado a este repositório: cada `push` na branch `main`
+gera um novo deploy de produção automaticamente. Para publicar manualmente:
+
+```bash
+vercel deploy --prod --yes
+```
+
+`vercel.json` define `framework: vite`, `buildCommand: npm run build` e `outputDirectory: dist`.
+O `vite.config.ts` usa `base: './'`, então o bundle funciona em raiz de domínio ou subpasta.
+
 ## Rodar o projeto
 
 ```bash
